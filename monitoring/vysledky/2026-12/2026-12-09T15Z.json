@@ -1,0 +1,47 @@
+{
+    "schema": 2,
+    "datum": "2026-12-09",
+    "mereno": "2026-12-09T16:24:19+01:00",
+    "weby": [
+        {
+            "url": "https://zvedavka.cz/",
+            "stav": "v_poradku",
+            "http": 200,
+            "doba_ms": 489,
+            "obsah_ocekavany": true,
+            "certifikat_do": "2027-03-03T08:24:16Z",
+            "dni_do_konce": 83,
+            "problemy": []
+        },
+        {
+            "url": "https://onlinefakturuj.cz/",
+            "stav": "v_poradku",
+            "http": 200,
+            "doba_ms": 857,
+            "obsah_ocekavany": true,
+            "certifikat_do": "2027-02-09T02:19:23Z",
+            "dni_do_konce": 61,
+            "problemy": []
+        },
+        {
+            "url": "https://vyridimestavbu.cz/",
+            "stav": "v_poradku",
+            "http": 200,
+            "doba_ms": 679,
+            "obsah_ocekavany": true,
+            "certifikat_do": "2027-02-09T02:19:43Z",
+            "dni_do_konce": 61,
+            "problemy": []
+        },
+        {
+            "url": "https://tomas.saroun.me/",
+            "stav": "v_poradku",
+            "http": 200,
+            "doba_ms": 563,
+            "obsah_ocekavany": true,
+            "certifikat_do": "2027-01-17T05:02:49Z",
+            "dni_do_konce": 38,
+            "problemy": []
+        }
+    ]
+}
