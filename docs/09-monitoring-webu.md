@@ -21,16 +21,16 @@ seznamu ve funkce.php a testů. Samotné zapojení pravidel monitoring nezapín�
 
 <!-- monitoring:zacatek -->
 
-**Poslední měření:** 2026-12-26T05:21:08+01:00 (Europe/Prague).
+**Poslední měření:** 2026-12-26T06:20:19+01:00 (Europe/Prague).
 
 | Web | HTTP | Odezva | Certifikát do (UTC) | Výsledek |
 |---|---|---|---|---|
-| [zvedavka.cz](https://zvedavka.cz/) | 200 | 551 ms | 2027-03-03 | V pořádku |
-| [onlinefakturuj.cz](https://onlinefakturuj.cz/) | 200 | 861 ms | 2027-02-09 | V pořádku |
+| [zvedavka.cz](https://zvedavka.cz/) | 200 | 523 ms | 2027-03-03 | V pořádku |
+| [onlinefakturuj.cz](https://onlinefakturuj.cz/) | 200 | 860 ms | 2027-02-09 | V pořádku |
 | [vyridimestavbu.cz](https://vyridimestavbu.cz/) | 200 | 944 ms | 2027-02-09 | V pořádku |
-| [tomas.saroun.me](https://tomas.saroun.me/) | 200 | 729 ms | 2027-03-18 | V pořádku |
+| [tomas.saroun.me](https://tomas.saroun.me/) | 200 | 723 ms | 2027-03-18 | V pořádku |
 
-[Hodinový záznam](../monitoring/vysledky/2026-12/2026-12-26T04Z.json). Jednorázové měření, nikoli nepřetržitá dostupnost.
+[Hodinový záznam](../monitoring/vysledky/2026-12/2026-12-26T05Z.json). Jednorázové měření, nikoli nepřetržitá dostupnost.
 
 <!-- monitoring:konec -->
 
